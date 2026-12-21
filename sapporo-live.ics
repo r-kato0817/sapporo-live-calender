@@ -16,82 +16,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:precioushall-20261213-realize@precioushall.com
-DTSTAMP:20261220T075321Z
-SUMMARY:REALIZE @ PRECIOUS HALL
-LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
-DTSTART;TZID=Asia/Tokyo:20261213T190000
-DTEND;TZID=Asia/Tokyo:20261214T010000
-DESCRIPTION:MUSIC BY: YAKKO KAZ\n\nTICKET: MB&WF 1000 | DOOR 1500 - 19:00~2
- 4:00\n\nSTART: 19:00 (end time not published\, ~6h assumed)\n\nDetails: ht
- tp://www.precioushall.com/schedule/202612/1213realize.html
-URL:http://www.precioushall.com/schedule/202612/1213realize.html
-END:VEVENT
-BEGIN:VEVENT
-UID:precioushall-20261214-idealist@precioushall.com
-DTSTAMP:20261220T075321Z
-SUMMARY:IDEALIST @ PRECIOUS HALL
-LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DESCRIPTION:MUSIC BY: INO M.KANZAKI SUW\n\nTICKET: MB&WF 1500 DOOR 2000\n\n
- Details: http://www.precioushall.com/schedule/202612/1214idealist.html
-URL:http://www.precioushall.com/schedule/202612/1214idealist.html
-END:VEVENT
-BEGIN:VEVENT
-UID:precioushall-20261216-rondas@precioushall.com
-DTSTAMP:20261220T075321Z
-SUMMARY:RONDAS @ PRECIOUS HALL
-LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
-DTSTART;TZID=Asia/Tokyo:20261216T210000
-DTEND;TZID=Asia/Tokyo:20261217T030000
-DESCRIPTION:MUSIC BY: TSUJI\n\nTICKET: MB&WF 1000 | DOOR 1500 - 21:00~3:00\
- n\nSTART: 21:00 (end time not published\, ~6h assumed)\n\nDetails: http://
- www.precioushall.com/schedule/202612/1216rondas.html
-URL:http://www.precioushall.com/schedule/202612/1216rondas.html
-END:VEVENT
-BEGIN:VEVENT
-UID:precioushall-20261217-material@precioushall.com
-DTSTAMP:20261220T075321Z
-SUMMARY:MATERIAL @ PRECIOUS HALL
-LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
-DTSTART;TZID=Asia/Tokyo:20261217T210000
-DTEND;TZID=Asia/Tokyo:20261218T030000
-DESCRIPTION:MUSIC BY: MASAYA WACCHI\n\nTICKET: MB&WF 1000 DOOR 1500 - 21:00
- ~\n\nSTART: 21:00 (end time not published\, ~6h assumed)\n\nDetails: http:
- //www.precioushall.com/schedule/202612/1217material.html
-URL:http://www.precioushall.com/schedule/202612/1217material.html
-END:VEVENT
-BEGIN:VEVENT
-UID:precioushall-20261218-abfact@precioushall.com
-DTSTAMP:20261220T075321Z
-SUMMARY:ABFACT @ PRECIOUS HALL
-LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
-DTSTART;TZID=Asia/Tokyo:20261218T220000
-DTEND;TZID=Asia/Tokyo:20261219T040000
-DESCRIPTION:GUEST DJ: Ree.K YU-I\n\nDJ: MASARU and more…\n\nTICKET: WF 2\
- ,500 DOOR 3\,500 - 22:00~\n\nSTART: 22:00 (end time not published\, ~6h as
- sumed)\n\nDetails: http://www.precioushall.com/schedule/202612/1218abfact.
- html
-URL:http://www.precioushall.com/schedule/202612/1218abfact.html
-END:VEVENT
-BEGIN:VEVENT
-UID:precioushall-20261219-joy@precioushall.com
-DTSTAMP:20261220T075321Z
-SUMMARY:JOY @ PRECIOUS HALL
-LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
-DTSTART;TZID=Asia/Tokyo:20261219T230000
-DTEND;TZID=Asia/Tokyo:20261220T050000
-DESCRIPTION:Subtitle: THE RETURN OF COSMIC RITUAL FEATURING JOAQUIN JOE CLA
- USSELL\n\nMUSIC BY: JOAQUIN JOE CLAUSSELL KO-G\n\nTICKET: TICKET 3000(LTD.
- 20) MB&WF 3500 DOOR 4000 - 23:00~\n\nSTART: 23:00 (end time not published\
- , ~6h assumed)\n\nDetails: http://www.precioushall.com/schedule/202612/121
- 9joy.html
-URL:http://www.precioushall.com/schedule/202612/1219joy.html
-END:VEVENT
-BEGIN:VEVENT
 UID:precioushall-20261223-laid-back-floor-meets-folflore@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:LAID BACK FLOOR meets FOLFLORE @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20261223T210000
@@ -103,7 +29,7 @@ URL:http://www.precioushall.com/schedule/202612/1223lmf.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20261224-version@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:VERSION @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20261224T220000
@@ -116,7 +42,7 @@ URL:http://www.precioushall.com/schedule/202612/1224version.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20261225-texture@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:TEXTURE @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20261225T230000
@@ -129,7 +55,7 @@ URL:http://www.precioushall.com/schedule/202612/1225texture.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20261226-confusion@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:CONFUSION @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20261226T230000
@@ -142,7 +68,7 @@ URL:http://www.precioushall.com/schedule/202612/1226confusion.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20261227-ballroom@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:Ballroom’ @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20261227T190000
@@ -154,7 +80,7 @@ URL:http://www.precioushall.com/schedule/202612/1227ballroom.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20261228-sound-laboratory@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:SOUND LABORATORY @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20261228T200000
@@ -167,7 +93,7 @@ URL:http://www.precioushall.com/schedule/202612/1228soundlaboratory.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270102-joy@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:JOY @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270102T200000
@@ -180,7 +106,7 @@ URL:http://www.precioushall.com/schedule/202701/0102joy.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270103-color-of-ecm@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:COLOR OF ECM @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270103T180000
@@ -193,7 +119,7 @@ URL:http://www.precioushall.com/schedule/202701/0103colorofecm.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270108-archiv@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:ARCHIV @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270108T230000
@@ -205,7 +131,7 @@ URL:http://www.precioushall.com/schedule/202701/0108archiv.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270109-dubsession@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:DUBSESSION @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270109T230000
@@ -218,7 +144,7 @@ URL:http://www.precioushall.com/schedule/202701/0109dubsession.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270110-ballroom@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:Ballroom’ @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270110T190000
@@ -229,8 +155,21 @@ DESCRIPTION:MUSIC BY: ONO\n\nTICKET: MEMBER & W/FLYER 1\,000 | DOOR 1\,500
 URL:http://www.precioushall.com/schedule/202701/0110ballroom.html
 END:VEVENT
 BEGIN:VEVENT
+UID:precioushall-20270111-crescendo@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:crescendo @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270111T210000
+DTEND;TZID=Asia/Tokyo:20270112T030000
+DESCRIPTION:MUSIC BY: SHIRATORI\n\nTICKET: MEMBER & W/FLYER 1\,500 | DOOR 2
+ \,000 - 21:00~3\;00\n\nSTART: 21:00 (end time not published\, ~6h assumed)
+ \n\nDetails: http://www.precioushall.com/schedule/202701/0111crescendo.htm
+ l
+URL:http://www.precioushall.com/schedule/202701/0111crescendo.html
+END:VEVENT
+BEGIN:VEVENT
 UID:precioushall-20270113-portal@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:PORTAL @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270113T200000
@@ -242,7 +181,7 @@ URL:http://www.precioushall.com/schedule/202701/0113portal.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270114-polan@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:POLAN @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270114T210000
@@ -254,7 +193,7 @@ URL:http://www.precioushall.com/schedule/202701/0114polan.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270115-steampunk-na-yoru@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:STEAMPUNK na YORU @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270115T220000
@@ -267,7 +206,7 @@ URL:http://www.precioushall.com/schedule/202701/0115steampunk.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270116-cloud9@precioushall.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:CLOUD9 @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270116T230000
@@ -279,8 +218,106 @@ DESCRIPTION:MUSIC BY: KANI YUJI KAWASAKI from NYC\n\nTICKET: MEMBER & W/FLY
 URL:http://www.precioushall.com/schedule/202701/0116cloud9.html
 END:VEVENT
 BEGIN:VEVENT
+UID:precioushall-20270117-confusion@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:CONFUSION @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270117T190000
+DTEND;TZID=Asia/Tokyo:20270118T010000
+DESCRIPTION:Subtitle: -ASTRAL TIME-\n\nMUSIC BY: KEIJI K-SK SHU-CHO\n\nTICK
+ ET: MB&WF 1000 | DOOR 1500 - 19:00~24:00\n\nSTART: 19:00 (end time not pub
+ lished\, ~6h assumed)\n\nDetails: http://www.precioushall.com/schedule/202
+ 701/0117confusion.html
+URL:http://www.precioushall.com/schedule/202701/0117confusion.html
+END:VEVENT
+BEGIN:VEVENT
+UID:precioushall-20270121-material@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:MATERIAL @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270121T210000
+DTEND;TZID=Asia/Tokyo:20270122T030000
+DESCRIPTION:MUSIC BY: MASAYA WACCHI KATSUMI\n\nTICKET: MB&WF 1000 | DOOR 15
+ 00 - 21:00~\n\nSTART: 21:00 (end time not published\, ~6h assumed)\n\nDeta
+ ils: http://www.precioushall.com/schedule/202701/0121material.html
+URL:http://www.precioushall.com/schedule/202701/0121material.html
+END:VEVENT
+BEGIN:VEVENT
+UID:precioushall-20270122-kreis@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:KREIS @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270122T220000
+DTEND;TZID=Asia/Tokyo:20270123T040000
+DESCRIPTION:MUSIC BY: P-YAN(A.S.F.RECS) Yukio Kanai(LIVE) KNKN &more…\n\n
+ TICKET: MB&WF 2500 | DOOR 3500 - 22:00~\n\nSTART: 22:00 (end time not publ
+ ished\, ~6h assumed)\n\nDetails: http://www.precioushall.com/schedule/2027
+ 01/0122kreis.html
+URL:http://www.precioushall.com/schedule/202701/0122kreis.html
+END:VEVENT
+BEGIN:VEVENT
+UID:precioushall-20270123-laid-back-floor-meets-folflore@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:LAID BACK FLOOR meets FOLFLORE @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270123T220000
+DTEND;TZID=Asia/Tokyo:20270124T040000
+DESCRIPTION:MUSIC BY: HIRATA DAINU\n\nTICKET: MB&WF 1000 | DOOR 1500 - 22:0
+ 0~5:00\n\nSTART: 22:00 (end time not published\, ~6h assumed)\n\nDetails: 
+ http://www.precioushall.com/schedule/202701/0123lmf.html
+URL:http://www.precioushall.com/schedule/202701/0123lmf.html
+END:VEVENT
+BEGIN:VEVENT
+UID:precioushall-20270124-sunday-sauce@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:SUNDAY SAUCE @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270124T190000
+DTEND;TZID=Asia/Tokyo:20270125T010000
+DESCRIPTION:MUSIC BY: ISSO KEITA\n\nTICKET: MB&WF 1000 | DOOR 1500 - 19:00~
+ 1:00\n\nSTART: 19:00 (end time not published\, ~6h assumed)\n\nDetails: ht
+ tp://www.precioushall.com/schedule/202701/0124sundaysauce.html
+URL:http://www.precioushall.com/schedule/202701/0124sundaysauce.html
+END:VEVENT
+BEGIN:VEVENT
+UID:precioushall-20270128-version@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:VERSION @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270128T220000
+DTEND;TZID=Asia/Tokyo:20270129T040000
+DESCRIPTION:SELECTOR: YUC KECCON\n\nTICKET: TICKET 1000 | MB&WF 1500 | DOOR
+  2000 - 22:00~\n\nSTART: 22:00 (end time not published\, ~6h assumed)\n\nD
+ etails: http://www.precioushall.com/schedule/202701/0128version.html
+URL:http://www.precioushall.com/schedule/202701/0128version.html
+END:VEVENT
+BEGIN:VEVENT
+UID:precioushall-20270129-spell@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:SPELL @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270129T230000
+DTEND;TZID=Asia/Tokyo:20270130T050000
+DESCRIPTION:Subtitle: -solo-\n\nMUSIC BY: UMI\n\nTICKET: MB&WF 1500 | DOOR 
+ 2000 - 23:00~\n\nSTART: 23:00 (end time not published\, ~6h assumed)\n\nDe
+ tails: http://www.precioushall.com/schedule/202701/0129spell.html
+URL:http://www.precioushall.com/schedule/202701/0129spell.html
+END:VEVENT
+BEGIN:VEVENT
+UID:precioushall-20270130-texture@precioushall.com
+DTSTAMP:20261221T084320Z
+SUMMARY:TEXTURE @ PRECIOUS HALL
+LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
+DTSTART;TZID=Asia/Tokyo:20270130T230000
+DTEND;TZID=Asia/Tokyo:20270131T050000
+DESCRIPTION:MUSIC BY: MAL CHANN KOUHEY KATANA\n\nTICKET: MB&WF 1500 | DOOR 
+ 2000 - 23:00~\n\nSTART: 23:00 (end time not published\, ~6h assumed)\n\nDe
+ tails: http://www.precioushall.com/schedule/202701/0130texture.html
+URL:http://www.precioushall.com/schedule/202701/0130texture.html
+END:VEVENT
+BEGIN:VEVENT
 UID:soundcrue-20261204-salon-presents-premium@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:Salonタレ目 presents 割れ目PREMIUM 「山本精一ソロ（
  うたもの）」 @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
@@ -306,7 +343,7 @@ URL:https://soundcrue.com/schedule/salon%e3%82%bf%e3%83%ac%e7%9b%ae-present
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261205-salon-presents-premium@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:Salonタレ目 presents 割れ目PREMIUM 「山本精一ソロ（
  ギター中心の実験的音世界）」 @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
@@ -332,7 +369,7 @@ URL:https://soundcrue.com/schedule/salon%e3%82%bf%e3%83%ac%e7%9b%ae-present
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261212-private-event@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:private event @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;VALUE=DATE:20261212
@@ -342,7 +379,7 @@ URL:https://soundcrue.com/schedule/private-event/
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261213-private-event@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:private event @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;VALUE=DATE:20261213
@@ -352,7 +389,7 @@ URL:https://soundcrue.com/schedule/private-event-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261216-safari@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:“safari” @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;TZID=Asia/Tokyo:20261216T193000
@@ -366,7 +403,7 @@ URL:https://soundcrue.com/schedule/safari-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261219-private-event@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:private event @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;VALUE=DATE:20261219
@@ -376,7 +413,7 @@ URL:https://soundcrue.com/schedule/private-event-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261220-private-event@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:private event @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;VALUE=DATE:20261220
@@ -386,7 +423,7 @@ URL:https://soundcrue.com/schedule/private-event-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261227-same-as@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:“same as” @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;TZID=Asia/Tokyo:20261227T190000
@@ -400,7 +437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261228-chikyunokiki-pampas-fields-noise-found-art-2man-live
  @soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:chikyunokiki ×Pampas Fields Noise Found art 2man Live @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;TZID=Asia/Tokyo:20261228T200000
@@ -414,7 +451,7 @@ URL:https://soundcrue.com/schedule/chikyunokiki-xpampas-fields-noise-found-
 END:VEVENT
 BEGIN:VEVENT
 UID:soundcrue-20261229-goodbye-2026@soundcrue.com
-DTSTAMP:20261220T075321Z
+DTSTAMP:20261221T084320Z
 SUMMARY:“goodbye 2026” @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
 DTSTART;TZID=Asia/Tokyo:20261229T180000
