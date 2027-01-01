@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:precioushall-20270102-joy@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:JOY @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270102T200000
@@ -30,7 +30,7 @@ URL:http://www.precioushall.com/schedule/202701/0102joy.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270103-color-of-ecm@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:COLOR OF ECM @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270103T180000
@@ -43,7 +43,7 @@ URL:http://www.precioushall.com/schedule/202701/0103colorofecm.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270108-archiv@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:ARCHIV @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270108T230000
@@ -55,7 +55,7 @@ URL:http://www.precioushall.com/schedule/202701/0108archiv.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270109-dubsession@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:DUBSESSION @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270109T230000
@@ -68,7 +68,7 @@ URL:http://www.precioushall.com/schedule/202701/0109dubsession.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270110-ballroom@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:Ballroom’ @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270110T190000
@@ -80,7 +80,7 @@ URL:http://www.precioushall.com/schedule/202701/0110ballroom.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270111-crescendo@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:crescendo @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270111T210000
@@ -93,7 +93,7 @@ URL:http://www.precioushall.com/schedule/202701/0111crescendo.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270113-portal@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:PORTAL @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270113T200000
@@ -105,7 +105,7 @@ URL:http://www.precioushall.com/schedule/202701/0113portal.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270114-polan@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:POLAN @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270114T210000
@@ -117,7 +117,7 @@ URL:http://www.precioushall.com/schedule/202701/0114polan.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270115-steampunk-na-yoru@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:STEAMPUNK na YORU @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270115T220000
@@ -130,7 +130,7 @@ URL:http://www.precioushall.com/schedule/202701/0115steampunk.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270116-cloud9@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:CLOUD9 @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270116T230000
@@ -143,7 +143,7 @@ URL:http://www.precioushall.com/schedule/202701/0116cloud9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270117-confusion@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:CONFUSION @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270117T190000
@@ -156,7 +156,7 @@ URL:http://www.precioushall.com/schedule/202701/0117confusion.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270121-material@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:MATERIAL @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270121T210000
@@ -168,7 +168,7 @@ URL:http://www.precioushall.com/schedule/202701/0121material.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270122-kreis@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:KREIS @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270122T220000
@@ -181,7 +181,7 @@ URL:http://www.precioushall.com/schedule/202701/0122kreis.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270123-laid-back-floor-meets-folflore@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:LAID BACK FLOOR meets FOLFLORE @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270123T220000
@@ -193,7 +193,7 @@ URL:http://www.precioushall.com/schedule/202701/0123lmf.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270124-sunday-sauce@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:SUNDAY SAUCE @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270124T190000
@@ -205,7 +205,7 @@ URL:http://www.precioushall.com/schedule/202701/0124sundaysauce.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270128-version@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:VERSION @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270128T220000
@@ -217,7 +217,7 @@ URL:http://www.precioushall.com/schedule/202701/0128version.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270129-spell@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:SPELL @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270129T230000
@@ -229,7 +229,7 @@ URL:http://www.precioushall.com/schedule/202701/0129spell.html
 END:VEVENT
 BEGIN:VEVENT
 UID:precioushall-20270130-texture@precioushall.com
-DTSTAMP:20261231T091320Z
+DTSTAMP:20270101T093714Z
 SUMMARY:TEXTURE @ PRECIOUS HALL
 LOCATION:PRECIOUS HALL (Parade B2F\, 札幌市中央区南2条西3丁目)
 DTSTART;TZID=Asia/Tokyo:20270130T230000
@@ -240,151 +240,115 @@ DESCRIPTION:MUSIC BY: MAL CHANN KOUHEY KATANA\n\nTICKET: MB&WF 1500 | DOOR
 URL:http://www.precioushall.com/schedule/202701/0130texture.html
 END:VEVENT
 BEGIN:VEVENT
-UID:soundcrue-20261204-salon-presents-premium@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:Salonタレ目 presents 割れ目PREMIUM 「山本精一ソロ（
- うたもの）」 @ SOUND CRUE
+UID:soundcrue-20270108-min-site-northern-lighthouse-rosapolvere-japan-tour-
+ 2027@soundcrue.com
+DTSTAMP:20270101T093714Z
+SUMMARY:“min site” -northern lighthouse × rosapolvere japan tour 2027-
+  @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;TZID=Asia/Tokyo:20261204T193000
-DTEND;TZID=Asia/Tokyo:20261204T223000
-DESCRIPTION:LINEUP:\n山本精一\n※店頭にてチケットの販売を
- しています。\n対応可能日時が限られているため、ご購
- 入の際は「CONTACT」より一度ご連絡ください\n※お支払
- 方法は現金のみです\n※遠方にお住まいなど直接ご来店
- が難しい場合は、別途ご案内を差し上げます\n「CONTACT
- 」よりご連絡ください\n※10歳未満のお子様はご入場い
- ただけません\n\nTICKET: 2days通し券：8\,500円 / 単日前売り
- 券：4\,500円 / 単日当日券：5\,000円 / U23前売り券(各日)：
- 3\,500円 | (+1drink ¥600)\n\nOPEN: 19:00\n\nSTART: 19:30 (end time not p
- ublished\, ~3h assumed)\n\nDetails: https://soundcrue.com/schedule/salon%e
- 3%82%bf%e3%83%ac%e7%9b%ae-presents-%e5%89%b2%e3%82%8c%e7%9b%aepremium-%e3%
- 80%8c%e5%b1%b1%e6%9c%ac%e7%b2%be%e4%b8%80%e3%82%bd%e3%83%ad%ef%bc%88%e3%81
- %86%e3%81%9f%e3%82%82%e3%81%ae%ef%bc%89/
-URL:https://soundcrue.com/schedule/salon%e3%82%bf%e3%83%ac%e7%9b%ae-present
- s-%e5%89%b2%e3%82%8c%e7%9b%aepremium-%e3%80%8c%e5%b1%b1%e6%9c%ac%e7%b2%be%
- e4%b8%80%e3%82%bd%e3%83%ad%ef%bc%88%e3%81%86%e3%81%9f%e3%82%82%e3%81%ae%ef
- %bc%89/
+DTSTART;TZID=Asia/Tokyo:20270108T193000
+DTEND;TZID=Asia/Tokyo:20270108T223000
+DESCRIPTION:LINEUP:\nnorthern lighthouse(Italy)\nrosapolvere(Italy)\nkushic
+ o\nSETTNN\n枝\n\nTICKET: adv ¥2\,000/door ¥2\,500(+1drink ¥600/高校
+ 生ドリンク¥300)\n\nOPEN: 19:00\n\nSTART: 19:30 (end time not publish
+ ed\, ~3h assumed)\n\nDetails: https://soundcrue.com/schedule/min-site-nort
+ hern-lighthouse-x-rosapolvere-japan-tour-2027/
+URL:https://soundcrue.com/schedule/min-site-northern-lighthouse-x-rosapolve
+ re-japan-tour-2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:soundcrue-20261205-salon-presents-premium@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:Salonタレ目 presents 割れ目PREMIUM 「山本精一ソロ（
- ギター中心の実験的音世界）」 @ SOUND CRUE
+UID:soundcrue-20270109-meanmachine@soundcrue.com
+DTSTAMP:20270101T093714Z
+SUMMARY:“MeanMachine” @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;TZID=Asia/Tokyo:20261205T193000
-DTEND;TZID=Asia/Tokyo:20261205T223000
-DESCRIPTION:LINEUP:\n山本精一\n※店頭にてチケットの販売を
- しています。\n対応可能日時が限られているため、ご購
- 入の際は「CONTACT」より一度ご連絡ください\n※お支払
- 方法は現金のみです\n※遠方にお住まいなど直接ご来店
- が難しい場合は、別途ご案内を差し上げます\n「CONTACT
- 」よりご連絡ください\n※10歳未満のお子様はご入場い
- ただけません\n\nTICKET: 2days通し券：8\,500円 / 単日前売り
- 券：4\,500円 / 単日当日券：5\,000円 / U23前売り券(各日)：
- 3\,500円 | (+1drink ¥600)\n\nOPEN: 19:00\n\nSTART: 19:30 (end time not p
- ublished\, ~3h assumed)\n\nDetails: https://soundcrue.com/schedule/salon%e
- 3%82%bf%e3%83%ac%e7%9b%ae-presents-%e5%89%b2%e3%82%8c%e7%9b%aepremium-%e3%
- 80%8c%e5%b1%b1%e6%9c%ac%e7%b2%be%e4%b8%80%e3%82%bd%e3%83%ad%ef%bc%88%e3%82
- %ae%e3%82%bf%e3%83%bc%e4%b8%ad%e5%bf%83/
-URL:https://soundcrue.com/schedule/salon%e3%82%bf%e3%83%ac%e7%9b%ae-present
- s-%e5%89%b2%e3%82%8c%e7%9b%aepremium-%e3%80%8c%e5%b1%b1%e6%9c%ac%e7%b2%be%
- e4%b8%80%e3%82%bd%e3%83%ad%ef%bc%88%e3%82%ae%e3%82%bf%e3%83%bc%e4%b8%ad%e5
- %bf%83/
+DTSTART;TZID=Asia/Tokyo:20270109T183000
+DTEND;TZID=Asia/Tokyo:20270109T213000
+DESCRIPTION:LINEUP:\noboro\nSuper Good Mornings\nmateno\ninhersnoozing\nSEN
+ TI M\nミートボールポン！\n\nTICKET: adv ¥2\,000/door ¥2\,500(+1
+ drink ¥600/高校生ドリンク¥300)\n\nOPEN: 18:00\n\nSTART: 18:30 (en
+ d time not published\, ~3h assumed)\n\nDetails: https://soundcrue.com/sche
+ dule/meanmachine/
+URL:https://soundcrue.com/schedule/meanmachine/
 END:VEVENT
 BEGIN:VEVENT
-UID:soundcrue-20261212-private-event@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:private event @ SOUND CRUE
+UID:soundcrue-20270110-alt-side@soundcrue.com
+DTSTAMP:20270101T093714Z
+SUMMARY:“alt side” @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DESCRIPTION:Details: https://soundcrue.com/schedule/private-event/
-URL:https://soundcrue.com/schedule/private-event/
+DTSTART;TZID=Asia/Tokyo:20270110T183000
+DTEND;TZID=Asia/Tokyo:20270110T213000
+DESCRIPTION:LINEUP:\n大拠点\nオートファジー\nダディシャン\n
+ エンマンズ\nCRISIS OVER\nモグラモーメント\n\nTICKET: adv ¥2\
+ ,000/door ¥2\,500(+1drink ¥600/高校生ドリンク¥300)\n\nOPEN: 18:0
+ 0\n\nSTART: 18:30 (end time not published\, ~3h assumed)\n\nDetails: https
+ ://soundcrue.com/schedule/alt-side/
+URL:https://soundcrue.com/schedule/alt-side/
 END:VEVENT
 BEGIN:VEVENT
-UID:soundcrue-20261213-private-event@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:private event @ SOUND CRUE
+UID:soundcrue-20270111-stem@soundcrue.com
+DTSTAMP:20270101T093714Z
+SUMMARY:“stem” @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:Details: https://soundcrue.com/schedule/private-event-2/
-URL:https://soundcrue.com/schedule/private-event-2/
+DTSTART;TZID=Asia/Tokyo:20270111T183000
+DTEND;TZID=Asia/Tokyo:20270111T213000
+DESCRIPTION:LINEUP:\nmarry poppins\nMiidee\nみみバンド\nはいらる\n
+ インクと妄想\nFool For Fiesta\n\nTICKET: adv ¥2\,000/door ¥2\,500(
+ +1drink ¥600/高校生ドリンク¥300)\n\nOPEN: 18:00\n\nSTART: 18:30 (
+ end time not published\, ~3h assumed)\n\nDetails: https://soundcrue.com/sc
+ hedule/stem/
+URL:https://soundcrue.com/schedule/stem/
 END:VEVENT
 BEGIN:VEVENT
-UID:soundcrue-20261216-safari@soundcrue.com
-DTSTAMP:20261231T091320Z
+UID:soundcrue-20270122-love-hope@soundcrue.com
+DTSTAMP:20270101T093714Z
+SUMMARY:LOVE & HOPE @ SOUND CRUE
+LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
+DTSTART;TZID=Asia/Tokyo:20270122T194500
+DTEND;TZID=Asia/Tokyo:20270122T224500
+DESCRIPTION:LINEUP:\nYukii with band\nナイトDEライト\n\nTICKET: adv 
+ ¥2\,500/door ¥3\,000(+1drink ¥600)\n\nOPEN: 19:15\n\nSTART: 19:45 (end 
+ time not published\, ~3h assumed)\n\nDetails: https://soundcrue.com/schedu
+ le/love-hope/
+URL:https://soundcrue.com/schedule/love-hope/
+END:VEVENT
+BEGIN:VEVENT
+UID:soundcrue-20270123-animal@soundcrue.com
+DTSTAMP:20270101T093714Z
+SUMMARY:“animal” @ SOUND CRUE
+LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
+DTSTART;TZID=Asia/Tokyo:20270123T183000
+DTEND;TZID=Asia/Tokyo:20270123T213000
+DESCRIPTION:LINEUP:\nDeep\nOverCome\nplantiqne\n浮世の曼荼羅ズ\nThax
+ i\n\nTICKET: adv ¥2\,000/door ¥2\,500(+1drink ¥600/高校生ドリン
+ ク¥300)\n\nOPEN: 18:00\n\nSTART: 18:30 (end time not published\, ~3h ass
+ umed)\n\nDetails: https://soundcrue.com/schedule/animal-10/
+URL:https://soundcrue.com/schedule/animal-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:soundcrue-20270124-jungle@soundcrue.com
+DTSTAMP:20270101T093714Z
+SUMMARY:“jungle” @ SOUND CRUE
+LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
+DTSTART;TZID=Asia/Tokyo:20270124T183000
+DTEND;TZID=Asia/Tokyo:20270124T213000
+DESCRIPTION:LINEUP:\nU/arium\nElaine\nししし\n9sBlack\n\nTICKET: adv ¥2
+ \,000/door ¥2\,500(+1drink ¥600/高校生ドリンク¥300)\n\nOPEN: 18:
+ 00\n\nSTART: 18:30 (end time not published\, ~3h assumed)\n\nDetails: http
+ s://soundcrue.com/schedule/jungle-7/
+URL:https://soundcrue.com/schedule/jungle-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:soundcrue-20270131-safari@soundcrue.com
+DTSTAMP:20270101T093714Z
 SUMMARY:“safari” @ SOUND CRUE
 LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;TZID=Asia/Tokyo:20261216T193000
-DTEND;TZID=Asia/Tokyo:20261216T223000
-DESCRIPTION:LINEUP:\nKEEWO\n村瀬勇汽\n石崎聖五(お願いジョン
- ソン聴いてくれ)\nサトウハヤト(oboro)\n\nTICKET: adv ¥2\,000/
- door ¥2\,500(+1drink ¥600/高校生ドリンク¥300)\n\nOPEN: 19:00\n\n
- START: 19:30 (end time not published\, ~3h assumed)\n\nDetails: https://so
- undcrue.com/schedule/safari-11/
-URL:https://soundcrue.com/schedule/safari-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:soundcrue-20261219-private-event@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:private event @ SOUND CRUE
-LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DESCRIPTION:Details: https://soundcrue.com/schedule/private-event-3/
-URL:https://soundcrue.com/schedule/private-event-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:soundcrue-20261220-private-event@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:private event @ SOUND CRUE
-LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:Details: https://soundcrue.com/schedule/private-event-4/
-URL:https://soundcrue.com/schedule/private-event-4/
-END:VEVENT
-BEGIN:VEVENT
-UID:soundcrue-20261227-same-as@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:“same as” @ SOUND CRUE
-LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;TZID=Asia/Tokyo:20261227T190000
-DTEND;TZID=Asia/Tokyo:20261227T220000
-DESCRIPTION:LINEUP:\nNO-SATSU BATTERY\nはためき\nTHEEE林’s\nUhhwee\n
- \nTICKET: adv ¥2\,000/door ¥2\,500(+1drink ¥600/高校生ドリンク¥
- 300)\n\nOPEN: 18:30\n\nSTART: 19:00 (end time not published\, ~3h assumed)
- \n\nDetails: https://soundcrue.com/schedule/same-as/
-URL:https://soundcrue.com/schedule/same-as/
-END:VEVENT
-BEGIN:VEVENT
-UID:soundcrue-20261228-chikyunokiki-pampas-fields-noise-found-art-2man-live
- @soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:chikyunokiki ×Pampas Fields Noise Found art 2man Live @ SOUND CRUE
-LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;TZID=Asia/Tokyo:20261228T200000
-DTEND;TZID=Asia/Tokyo:20261228T230000
-DESCRIPTION:LINEUP:\nchikyunokiki\nPampas Fields Noise Found art\n\nTICKET:
-  ¥3\,000/U-23 ¥2\,000 (+1dr/nk ¥600)\n\nOPEN: 19:30\n\nSTART: 20:00 (en
- d time not published\, ~3h assumed)\n\nDetails: https://soundcrue.com/sche
- dule/chikyunokiki-xpampas-fields-noise-found-art-2man-live/
-URL:https://soundcrue.com/schedule/chikyunokiki-xpampas-fields-noise-found-
- art-2man-live/
-END:VEVENT
-BEGIN:VEVENT
-UID:soundcrue-20261229-goodbye-2026@soundcrue.com
-DTSTAMP:20261231T091320Z
-SUMMARY:“goodbye 2026” @ SOUND CRUE
-LOCATION:SOUND CRUE (札幌市中央区大通東2丁目15-1-2)
-DTSTART;TZID=Asia/Tokyo:20261229T180000
-DTEND;TZID=Asia/Tokyo:20261229T210000
-DESCRIPTION:LINEUP:\n今年もありがとうございました！\nサン
- クルフレンズによる演奏やビンゴ大会など、忘年会で
- す！\n\nTICKET: ¥1\,200 with 2drinks\n\nSTART: 18:00 (end time not publ
- ished\, ~3h assumed)\n\nDetails: https://soundcrue.com/schedule/goodbye-20
- 26/
-URL:https://soundcrue.com/schedule/goodbye-2026/
+DTSTART;TZID=Asia/Tokyo:20270131T183000
+DTEND;TZID=Asia/Tokyo:20270131T213000
+DESCRIPTION:LINEUP:\nOTO\nエイセツノサイ\nトリプルプレイ\nSpu
+ r of Life\n魔風波\n\nTICKET: adv ¥2\,000/door ¥2\,500(+1drink ¥600/
+ 高校生ドリンク¥300)\n\nOPEN: 18:00\n\nSTART: 18:30 (end time not p
+ ublished\, ~3h assumed)\n\nDetails: https://soundcrue.com/schedule/safari-
+ 12/
+URL:https://soundcrue.com/schedule/safari-12/
 END:VEVENT
 END:VCALENDAR
